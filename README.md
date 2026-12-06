@@ -9,11 +9,11 @@
 
 - -I’m looking to collaborate on **AI Agents, Data Engineering Pipelines & Open-Source Developer Tools**
 
-- 👨‍💻 All of my projects are available at [https://github.com/amisha-srivastavaa](https://github.com/amisha-srivastavaa)
+- -All of my projects are available at [https://github.com/amisha-srivastavaa](https://github.com/amisha-srivastavaa)
 
-- How to reach me **amishasrivastava1004@gmail.com**
+- -How to reach me **amishasrivastava1004@gmail.com https://www.linkedin.com/in/amishasrivastava2104/**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1JrdYGbjHhDmECrzK2SWFkQa3xG3hIbW9/view?usp=sharing](https://drive.google.com/file/d/1JrdYGbjHhDmECrzK2SWFkQa3xG3hIbW9/view?usp=sharing)
+- - Know about my experiences [https://drive.google.com/file/d/1JrdYGbjHhDmECrzK2SWFkQa3xG3hIbW9/view?usp=sharing](https://drive.google.com/file/d/1JrdYGbjHhDmECrzK2SWFkQa3xG3hIbW9/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
