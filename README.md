@@ -56,7 +56,6 @@
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amisha-srivastavaa&show_icons=true&bg_color=121212&title_color=F5F0E8&icon_color=C9B99A&text_color=A8A29E&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amisha-srivastavaa&layout=compact&bg_color=121212&title_color=F5F0E8&text_color=A8A29E&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amisha-srivastavaa&bg_color=121212&color=F5F0E8&line=C9B99A&point=F5F0E8&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
