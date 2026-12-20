@@ -1,70 +1,75 @@
-<!-- Editorial Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:121212,100:1a1a1a&height=180&section=header&text=Amisha%20Srivastava&fontSize=34&fontColor=f5f0e8&desc=Computer%20Science%20%20·%20%20Applied%20AI%20%20·%20%20Data%20Engineering&descAlignY=68&descSize=13&descColor=c9b99a&fontAlignY=46" alt="Amisha Srivastava" />
-</p>
+<div align="center">
 
-<!-- Minimal Navigation Links -->
-<p align="center">
-  <sub>
-    <a href="https://linkedin.com/in/YOUR-LINKEDIN">LINKEDIN</a> &nbsp;·&nbsp;
-    <a href="mailto:YOUR-EMAIL@example.com">EMAIL</a> &nbsp;·&nbsp;
-    <a href="https://leetcode.com/YOUR-LEETCODE">LEETCODE</a>
-  </sub>
-</p>
-
-<br />
+<!-- Animated Minimal Header -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=F8FAFC&center=true&vCenter=true&width=750&lines=Amisha+Srivastava;ML+Engineer+%26+Systems+Builder;Applied+AI+%E2%80%A2+Data+Pipelines+%E2%80%A2+Security+Tooling" alt="Typing SVG" />
 
 <p align="center">
-  <i>Building intelligent systems with intention, clean architecture, and taste.</i>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-'29-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/CGPA-8.48-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/GSSoC'26-Contributor-0F172A?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to-Internships-10B981?style=flat-square" />
 </p>
 
-<br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/amishasrivastava2104/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:amishasrivastava2104@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+*Engineering intelligent systems with intention, clean architecture, and taste.*
+
+</div>
 
 ---
 
-### 01 — Profile
+### `$ whoami`
 
-Second-year B.Tech Computer Science student engineering **AI/ML applications**, **data pipelines**, and **security tooling**. Focused on shipping work that is technically rigorous and effortlessly designed.
+```yaml
+role:        "2nd Year B.Tech CSE Student @ ABES Engineering College"
+focus:       ["Applied ML", "Data Engineering", "AI Security", "C++ Systems"]
+community:   ["GSSoC '26 Contributor", "GDG Collaborator"]
+currently:   "Scaling ML prototypes & sharpening algorithmic problem solving"
+status:      "Open to SWE, AI/ML & Data Analytics internships"<div align="center">
 
-- **Education** — B.Tech CSE, ABES Engineering College *(8.48 CGPA)*
-- **Community** — GSSoC ’26 Contributor · GDG Collaborator
-- **Currently** — Scaling applied AI prototypes & deepening C++ problem solving
-- **Inquiries** — Open to Software Engineering, AI/ML & Data Analytics internships
-
----
-
-### 02 — Selected Works
-
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| **[DrishtiX](https://github.com/YOUR-GITHUB-USERNAME/DrishtiX)** | Applied ML | Power outage forecasting trained on 1.7M+ DOE EAGLE-I events. |
-| **[MergeConflict-GOTCHA](https://github.com/YOUR-GITHUB-USERNAME/MergeConflict-GOTCHA)** | AI Security | AST + LLM verifier catching mismatches between AI tool docs and code. |
-| **[Nirmaan](https://github.com/YOUR-GITHUB-USERNAME/Nirmaan)** | Data Engineering | MPLADS pipeline & PostgreSQL/Supabase schema for Smart India Hackathon. |
-
----
-
-### 03 — Technical Palette
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C++-1c1c1c?style=flat-square&logo=cplusplus&logoColor=c9b99a" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-1c1c1c?style=flat-square&logo=python&logoColor=c9b99a" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-1c1c1c?style=flat-square&logo=typescript&logoColor=c9b99a" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-1c1c1c?style=flat-square&logo=openjdk&logoColor=c9b99a" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-1c1c1c?style=flat-square&logo=postgresql&logoColor=c9b99a" alt="SQL" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/React-1c1c1c?style=flat-square&logo=react&logoColor=f5f0e8" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-1c1c1c?style=flat-square&logo=fastapi&logoColor=f5f0e8" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1c1c1c?style=flat-square&logo=postgresql&logoColor=f5f0e8" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-1c1c1c?style=flat-square&logo=supabase&logoColor=f5f0e8" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Cloud%20Run-1c1c1c?style=flat-square&logo=googlecloud&logoColor=f5f0e8" alt="Cloud Run" />
-  <img src="https://img.shields.io/badge/Power%20BI-1c1c1c?style=flat-square&logo=powerbi&logoColor=f5f0e8" alt="Power BI" />
-</p>
-
-<br />
-
----
+<!-- Animated Minimal Header -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=F8FAFC&center=true&vCenter=true&width=750&lines=Amisha+Srivastava;ML+Engineer+%26+Systems+Builder;Applied+AI+%E2%80%A2+Data+Pipelines+%E2%80%A2+Security+Tooling" alt="Typing SVG" />
 
 <p align="center">
-  <sub>© 2026 AMISHA SRIVASTAVA &nbsp;·&nbsp; DESIGNED WITH MINIMALISM</sub>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-'29-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/CGPA-8.48-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/GSSoC'26-Contributor-0F172A?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to-Internships-10B981?style=flat-square" />
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amishasrivastava2104/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:amishasrivastava2104@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+*Engineering intelligent systems with intention, clean architecture, and taste.*
+
+</div>
+
+---
+
+### `$ whoami`
+
+```yaml
+role:        "2nd Year B.Tech CSE Student @ ABES Engineering College"
+focus:       ["Applied ML", "Data Engineering", "AI Security", "C++ Systems"]
+community:   ["GSSoC '26 Contributor", "GDG Collaborator"]
+currently:   "Scaling ML prototypes & sharpening algorithmic problem solving"
+status:      "Open to SWE, AI/ML & Data Analytics internships"
